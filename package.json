@@ -19,7 +19,7 @@
     "traverse": "^0.6.6"
   },
   "devDependencies": {
-    "codecov": "^2.1.0",
+    "codecov": "^3.7.1",
     "eslint": "^3.19.0",
     "eslint-config-standard": "^10.2.1",
     "eslint-plugin-import": "^2.2.0",
